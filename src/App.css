@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .h1-style {
+    @apply text-5xl font-semibold my-5;
+  }
+
+  .h2-style {
+    @apply text-3xl font-semibold my-4;
+  }
+
+  .h3-style {
+    @apply text-2xl font-semibold my-3;
+  }
+
+  .p-style {
+    @apply text-lg mb-2;
+  }
+
+  .nav-link {
+    @apply block text-gray-600 bg-amber-400 px-10 py-2 rounded-xl text-2xl font-semibold border-2 border-transparent uppercase transition-all duration-200  [&.active]:text-white [&.active]:bg-amber-600 [&.active]:shadow-sm focus:outline-none focus:border-transparent;
+  }
+
+  .smBtn {
+    @apply px-4 py-2 text-white rounded-lg font-semibold text-center cursor-pointer;
+  }
+
+  .mdBtn {
+    @apply py-3 px-10 rounded-2xl text-xl font-semibold text-white cursor-pointer text-center;
+  }
+  .mdBtn:disabled {
+    @apply cursor-default;
+  }
+
+  .lgBtn {
+    @apply py-5 px-15 rounded-2xl text-2xl font-semibold text-white cursor-pointer text-center min-w-xs;
+  }
+
+  .counter-component {
+    @apply flex flex-col items-center justify-center shadow-2xl rounded-2xl p-9 max-w-md w-full;
+  }
+}
